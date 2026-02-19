@@ -1,0 +1,19 @@
+{
+    "name": "Waltz Cinema",
+    "open": 9,
+    "close": 1600,
+    "movies": [
+        {
+            "title": "She's dating a gangster",
+            "duration": 2
+        },
+        {
+            "title": "Interstellar",
+            "duration": 2
+        },
+        {
+            "title": "JJK 0",
+            "duration": 1
+        }
+    ]
+}

@@ -1,0 +1,22 @@
+{
+    "name": "Centro Escolar De Calumpit",
+    "departments": [
+        {
+            "name":"Centro Escolar De Calumpit",
+            "students": [
+                {
+                    "name": "Richard Carlo",
+                    "id": 202433049
+                },
+                {
+                    "name":"Jazrel",
+                    "id": 202434122
+                },
+                {
+                    "name": "Ouim",
+                    "id": 201975400
+                }
+            ]
+        }
+    ]
+}

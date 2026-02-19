@@ -1,0 +1,22 @@
+{
+    "user": {
+        "name": "Lods",
+        "transactions": [
+            {
+                "type": "Withdraw",
+                "amount": 100,
+                "date": "2026-03-09"
+            },
+            {
+                "type": "Deposit",
+                "amount": 100,
+                "date": "2026-03-09"
+            },
+            {
+                "type": "Balance Check",
+                "date": "2026-03-09"
+            }
+        ]
+    }
+
+}

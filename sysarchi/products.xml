@@ -1,0 +1,18 @@
+<store>
+    <name>WaltzMart</name>
+    <address>123, Lucena City</address>
+    <section>
+        <food>
+            <product>
+                <meat type="beef">Ground Beef</meat>
+                <price>$10</price>
+            </product>
+        </food>
+        <vegetable>
+            <product>
+                <eggplant>10 pcs eggplant</eggplant>
+                <price>$5</price>
+            </product>
+        </vegetable>
+    </section>
+</store>

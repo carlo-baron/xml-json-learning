@@ -1,0 +1,21 @@
+<cinema>
+    <name>Waltz Cinema</name>
+    <open>9</open>
+    <close>1600</close>
+    <movies>
+        <movie>
+            <title>She's dating a gangster</title>
+            <duration>2</duration>
+        </movie>
+        <movie>
+            <title>
+                Interstellar
+            </title>
+            <duration>2</duration>
+        </movie>
+        <movie>
+            <title>JJK 0</title>
+            <duration>1</duration>
+        </movie>
+    </movies>
+</cinema>

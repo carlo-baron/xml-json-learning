@@ -1,0 +1,18 @@
+{
+    "politicians": [
+        {
+            "name": "Mar Roxas",
+            "age": 67,
+            "achievements": [
+                "Traffic Enforcer"
+            ]
+        },
+        {
+            "name": "Bato",
+            "age": 42,
+            "achievements": [
+                "Police Service"
+            ]
+        }
+    ]
+}

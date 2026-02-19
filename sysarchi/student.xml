@@ -1,0 +1,22 @@
+<university>
+    <name>Centro Escolar De Calumpit</name>
+    <departments>
+        <department>
+            <name>CAMT</name>
+            <students>
+                <student>
+                    <name>Richard Carlo</name>
+                    <id>202433049</id>
+                </student>
+                <student>
+                    <name>Jazrel</name>
+                    <id>202434122</id>
+                </student>
+                <student>
+                    <name>Ouim Carl</name>
+                    <id>201975400</id>
+                </student>
+            </students>
+        </department>
+    </departments>
+</university>

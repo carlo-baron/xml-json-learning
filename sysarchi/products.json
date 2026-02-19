@@ -1,0 +1,22 @@
+{
+    "name": "WalzMart",
+    "address": "123, Lucena City",
+    "section": [
+        {
+            "food": [
+                {
+                    "meat": "Ground Beef",
+                    "price": 10
+                }
+            ]
+        },
+        {
+            "vegetable": [
+                {
+                    "eggplant": "10 pcs eggplant",
+                    "price": 5
+                }
+            ]
+        }
+    ]
+}

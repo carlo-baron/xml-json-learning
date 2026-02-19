@@ -1,0 +1,20 @@
+<politicians>
+    <politician>
+        <name>Mar Roxas</name>
+        <age>67</age>
+        <achievements>
+            <achievement>
+                Traffic Enforcer
+            </achievement>
+        </achievements>
+    </politician>
+    <politician>
+        <name>Bato</name>
+        <age>42</age>
+        <achievements>
+            <achievement>
+                Police Service
+            </achievement>
+        </achievements>
+    </politician>
+</politicians>
